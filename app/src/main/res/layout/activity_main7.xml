@@ -71,7 +71,7 @@
         app:layout_constraintVertical_bias="0.048" />
 
     <Button
-        android:id="@+id/button28"
+        android:id="@+id/butConfigura"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Configuraçoes"
@@ -79,12 +79,12 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="1.0"
-        app:layout_constraintStart_toEndOf="@+id/button6"
+        app:layout_constraintStart_toEndOf="@+id/butFavorito"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.18" />
 
     <Button
-        android:id="@+id/button29"
+        android:id="@+id/butFavorito"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="201dp"
@@ -99,7 +99,7 @@
         app:layout_constraintTop_toTopOf="@+id/view24" />
 
     <Button
-        android:id="@+id/button30"
+        android:id="@+id/butPefil"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="125dp"
@@ -117,7 +117,7 @@
         app:layout_constraintVertical_bias="0.0" />
 
     <Button
-        android:id="@+id/button31"
+        android:id="@+id/butonHome"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="125dp"

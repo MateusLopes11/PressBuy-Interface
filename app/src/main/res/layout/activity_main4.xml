@@ -60,7 +60,7 @@
         app:layout_constraintVertical_bias="0.048" />
 
     <Button
-        android:id="@+id/button14"
+        android:id="@+id/butConfigura"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Configuraçoes"
@@ -68,12 +68,12 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="1.0"
-        app:layout_constraintStart_toEndOf="@+id/button6"
+        app:layout_constraintStart_toEndOf="@+id/butFavorito"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.183" />
 
     <Button
-        android:id="@+id/button15"
+        android:id="@+id/butFavorito"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="202dp"
@@ -88,7 +88,7 @@
         app:layout_constraintTop_toTopOf="@+id/view9" />
 
     <Button
-        android:id="@+id/button16"
+        android:id="@+id/butPefil"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="95dp"
@@ -105,7 +105,7 @@
         app:layout_constraintTop_toTopOf="@+id/view9" />
 
     <Button
-        android:id="@+id/button17"
+        android:id="@+id/butonHome"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="125dp"
@@ -120,7 +120,7 @@
         app:layout_constraintTop_toTopOf="@+id/view9" />
 
     <Button
-        android:id="@+id/button19"
+        android:id="@+id/butEntrar"
         android:layout_width="160dp"
         android:layout_height="60dp"
         android:layout_marginStart="127dp"
@@ -135,7 +135,7 @@
         app:layout_constraintTop_toTopOf="@+id/view11" />
 
     <Button
-        android:id="@+id/button20"
+        android:id="@+id/butCriar"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="162dp"
@@ -166,7 +166,7 @@
         app:layout_constraintVertical_bias="0.048" />
 
     <EditText
-        android:id="@+id/editTextText9"
+        android:id="@+id/editarEmail"
         android:layout_width="210dp"
         android:layout_height="38dp"
         android:layout_marginStart="42dp"
@@ -186,7 +186,7 @@
         app:layout_constraintTop_toTopOf="@+id/view10" />
 
     <EditText
-        android:id="@+id/editTextText10"
+        android:id="@+id/editarSenha"
         android:layout_width="210dp"
         android:layout_height="38dp"
         android:layout_marginStart="42dp"
@@ -231,7 +231,7 @@
         android:text="senha"
         android:textColor="#FDFDFD"
         android:textSize="24sp"
-        app:layout_constraintBottom_toTopOf="@+id/editTextText10"
+        app:layout_constraintBottom_toTopOf="@+id/editarSenha"
         app:layout_constraintEnd_toEndOf="@+id/view10"
         app:layout_constraintStart_toStartOf="@+id/view11"
         app:layout_constraintTop_toTopOf="@+id/view10" />
