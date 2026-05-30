@@ -48,7 +48,7 @@ public class DBHelper extends SQLiteOpenHelper {
         onCreate(db);
     }
 
-    // Método auxiliar para inserir os jogos de teste (já existente)
+
     private void inserirJogoInicial(SQLiteDatabase db, String nome, double preco, String url) {
         ContentValues values = new ContentValues();
         values.put("nome", nome);
@@ -57,7 +57,7 @@ public class DBHelper extends SQLiteOpenHelper {
         db.insert("jogos", null, values);
     }
 
-    // Método para buscar os jogos e mandar para o RecyclerView (já existente)
+
     public List<Jogo> buscarTodosOsJogos() {
         List<Jogo> lista = new ArrayList<>();
         SQLiteDatabase db = this.getReadableDatabase();
@@ -78,7 +78,7 @@ public class DBHelper extends SQLiteOpenHelper {
 
     // ================= NOVOS MÉTODOS DE AUTENTICAÇÃO =================
 
-    // Método para Salvar o Usuário no Banco (Usado na MainActivity3)
+
     public boolean cadastrarUsuario(String nome, String email, String senha) {
         SQLiteDatabase db = this.getWritableDatabase();
         ContentValues values = new ContentValues();
@@ -93,7 +93,6 @@ public class DBHelper extends SQLiteOpenHelper {
         return resultado != -1;
     }
 
-    // Método para verificar se o Login é válido (Usado na MainActivity4)
     public boolean verificarLogin(String email, String senha) {
         SQLiteDatabase db = this.getReadableDatabase();
 
@@ -108,7 +107,7 @@ public class DBHelper extends SQLiteOpenHelper {
         // Retorna true se achou o usuário no banco
         return totalLinhas > 0;
     }
-    // Adicione este método para pegar o nome através do e-mail
+
     public String buscarNomePorEmail(String email) {
         SQLiteDatabase db = this.getReadableDatabase();
         String nome = "";

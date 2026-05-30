@@ -69,7 +69,7 @@ public class MainActivity4 extends AppCompatActivity {
                 if (loginValido) {
                     Toast.makeText(MainActivity4.this, "Login efetuado com sucesso!", Toast.LENGTH_LONG).show();
 
-                    // Em vez de usar o método irPara genérico aqui, fazemos a Intent manualmente para carregar o dado:
+
                     Intent intent = new Intent(MainActivity4.this, MainActivity.class);
                     intent.putExtra("EMAIL_LOGADO", emailAtual); // Envia o email digitado para a próxima tela
                     startActivity(intent);

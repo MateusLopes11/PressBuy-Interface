@@ -47,7 +47,7 @@ public class MainActivity5 extends AppCompatActivity {
         });
     }
 
-    // Método auxiliar para navegação limpa
+
     private void irPara(Class<?> destino) {
         Intent intent = new Intent(this, destino);
         startActivity(intent);
