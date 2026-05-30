@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#373737"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <View
+            android:id="@+id/view25"
+            android:layout_width="match_parent"
+            android:layout_height="171dp"
+            android:background="#1B345C"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView31"
+            android:layout_width="153dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="24dp"
+            android:background="#1B345C"
+            android:fontFamily="sans-serif"
+            android:text="Press Buy"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+            android:textColor="#FFFFFF"
+            app:autoSizeTextType="uniform"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <Button
+            android:id="@+id/butonHome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Home"
+            android:textSize="10sp"
+            app:layout_constraintBottom_toBottomOf="@+id/view25"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/butPefil"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Meu Perfil"
+            android:textSize="10sp"
+            app:layout_constraintBottom_toBottomOf="@+id/view25"
+            app:layout_constraintLeft_toRightOf="@+id/butonHome"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/butFavorito"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Favoritos"
+            android:textSize="10sp"
+            app:layout_constraintBottom_toBottomOf="@+id/view25"
+            app:layout_constraintLeft_toRightOf="@+id/butPefil"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/butConfigura"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Configuraçoes"
+            android:textSize="10sp"
+            app:layout_constraintBottom_toBottomOf="@+id/view25"
+            app:layout_constraintLeft_toRightOf="@+id/butFavorito"
+            app:layout_constraintRight_toRightOf="parent"
+            android:layout_marginBottom="8dp"/>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/view26"
+            android:layout_width="380dp"
+            android:layout_height="250dp"
+            android:layout_marginTop="16dp"
+            android:background="#1B345C"
+            android:padding="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/view25">
+
+            <ImageView
+                android:id="@+id/imgDetalheJogo"
+                android:layout_width="140dp"
+                android:layout_height="190dp"
+                android:scaleType="centerCrop"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                tools:src="@mipmap/ic_launcher" />
+
+            <TextView
+                android:id="@+id/txtInfoEspecificacoes"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:text="Lançamento: 15/11/2011\nDesenvolvedora: 343 Ind.\nCategoria: Ação, Espaço"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/imgDetalheJogo"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/txtPrecoPlataforma1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Steam: R$ 120,00"
+                android:textColor="#00FF88"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="@+id/txtInfoEspecificacoes"
+                app:layout_constraintTop_toBottomOf="@+id/txtInfoEspecificacoes" />
+
+            <TextView
+                android:id="@+id/txtPrecoPlataforma2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Xbox: R$ 160,00"
+                android:textColor="#00FF88"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="@+id/txtPrecoPlataforma1"
+                app:layout_constraintTop_toBottomOf="@+id/txtPrecoPlataforma1" />
+
+            <TextView
+                android:id="@+id/txtTituloDetalhe"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Nome do Jogo"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"
+                app:layout_constraintTop_toBottomOf="@+id/imgDetalheJogo"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <View
+            android:id="@+id/view27"
+            android:layout_width="380dp"
+            android:layout_height="200dp"
+            android:layout_marginTop="16dp"
+            android:background="#FFFFFF"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/view26" />
+
+        <ImageView
+            android:id="@+id/imgGraficoPreco"
+            android:layout_width="360dp"
+            android:layout_height="180dp"
+            android:scaleType="fitCenter"
+            android:src="@android:drawable/ic_menu_report_image"
+            app:layout_constraintTop_toTopOf="@+id/view27"
+            app:layout_constraintBottom_toBottomOf="@+id/view27"
+            app:layout_constraintStart_toStartOf="@+id/view27"
+            app:layout_constraintEnd_toEndOf="@+id/view27"/>
+
+        <TextView
+            android:id="@+id/lblSinopse"
+            android:layout_width="380dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Sinopse:"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/view27"
+            app:layout_constraintTop_toBottomOf="@+id/view27" />
+
+        <TextView
+            android:id="@+id/txtSinopseConteudo"
+            android:layout_width="380dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="#DDDDDD"
+            android:textSize="14sp"
+            android:text="A campanha de Halo Master Chief Collection oferece aos jogadores a chance de viver sua própria jornada nesta saga épica..."
+            app:layout_constraintStart_toStartOf="@+id/lblSinopse"
+            app:layout_constraintTop_toBottomOf="@+id/lblSinopse" />
+
+        <TextView
+            android:id="@+id/lblRequisitos"
+            android:layout_width="380dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Requisitos Mínimos:"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/txtSinopseConteudo"
+            app:layout_constraintTop_toBottomOf="@+id/txtSinopseConteudo" />
+
+        <TextView
+            android:id="@+id/txtRequisitosConteudo"
+            android:layout_width="380dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="24dp"
+            android:textColor="#DDDDDD"
+            android:textSize="14sp"
+            android:text="SO: Windows 7\nProcessador: AMD Phenom II X4 / Intel i3550\nMemória: 8 GB de RAM"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/lblRequisitos"
+            app:layout_constraintTop_toBottomOf="@+id/lblRequisitos" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
